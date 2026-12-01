@@ -1,7 +1,7 @@
 
 
 
-# ✨ Sparkle – Your Personal AI Friend
+# ✨ PERSONAL CHATBOT
 
 Sparkle is a simple AI-powered chatbot built using **Ollama, LangChain, and Streamlit**. It uses an open-source LLM to generate conversational responses locally, providing users with a personal AI companion.
 
