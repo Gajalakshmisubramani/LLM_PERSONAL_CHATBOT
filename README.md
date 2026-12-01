@@ -1,6 +1,6 @@
-Copy the entire content below and paste it directly into your GitHub `README.md` file.
 
-````
+
+
 # ✨ Sparkle – Your Personal AI Friend
 
 Sparkle is a simple AI-powered chatbot built using **Ollama, LangChain, and Streamlit**. It uses an open-source LLM to generate conversational responses locally, providing users with a personal AI companion.
@@ -40,7 +40,7 @@ Download and install Ollama from [ollama.com](https://ollama.com/).
 
 ```bash
 ollama pull llama3.2:1b
-````
+```
 
 ### 3. Install required Python packages
 
