@@ -1,7 +1,7 @@
 
 
 
-# ✨ PERSONAL CHATBOT
+#  PERSONAL CHATBOT
 
 a simple AI-powered chatbot built using **Ollama, LangChain, and Streamlit**. It uses an open-source LLM to generate conversational responses locally, providing users with a personal AI companion.
 
@@ -61,3 +61,12 @@ The Streamlit interface allows users to enter questions and receive AI-generated
 <img width="959" height="554" alt="Screenshot 2026-12-01 122831" src="https://github.com/user-attachments/assets/b2af8fc7-bf17-43ab-a7cd-f53bd5c605ae" />
 
 
+## ✨ More points to Know: 
+
+1. This Implementation does not store the previous conversations memory like chatgpt or claude
+
+2. The model used in this implementation is open source and running on local system
+
+3. you can customize the system prompt as your wish (I customized it as a personal assist chatbot named sparkle)
+
+4. you can choose the model based on the CPU and GPU capacity of your system (for example: a system of 8GB RAM and 4GB GPU you can choose model with 1B parameter or max of 3B parameter). 
