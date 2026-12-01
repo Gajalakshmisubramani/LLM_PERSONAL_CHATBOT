@@ -36,19 +36,18 @@ The application connects Ollama with LangChain components and a Streamlit interf
 
 Download and install Ollama from [ollama.com](https://ollama.com/).
 
-### 2. Download the Llama model
+### 2. Download the Llama model Terminal
 
 ```bash
 ollama pull llama3.2:1b
 ```
 
-### 3. Install required Python packages
-
+### 3. Install required Python packages 
 ```
 pip install langchain-community langchain-core streamlit
 ```
 
-### 4. Run the application
+### 4. Run the application 
 
 ```
 python -m streamlit run ollama_chatbot.py
@@ -61,6 +60,7 @@ Visit `http://localhost:8501` in your browser.
 ## **🖥️ Application Output**
 
 The Streamlit interface allows users to enter questions and receive AI-generated conversational responses.
+
 <img width="959" height="554" alt="Screenshot 2026-12-01 122831" src="https://github.com/user-attachments/assets/b2af8fc7-bf17-43ab-a7cd-f53bd5c605ae" />
 
 
@@ -68,11 +68,4 @@ The Streamlit interface allows users to enter questions and receive AI-generated
 
 Successfully developed a local AI chatbot by integrating an open-source LLM with LangChain and Streamlit, demonstrating prompt engineering, LLM integration, and interactive application development.
 
-```
-
-**Remember:** Create an `images` folder in your GitHub repository and upload:
-- `architecture.png` – Architecture diagram
-- `output.png` – Streamlit application screenshot
-
-The image filenames must match the README paths exactly.
 ```
