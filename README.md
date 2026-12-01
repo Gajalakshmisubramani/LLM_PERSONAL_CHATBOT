@@ -3,7 +3,7 @@
 
 # ✨ PERSONAL CHATBOT
 
-Sparkle is a simple AI-powered chatbot built using **Ollama, LangChain, and Streamlit**. It uses an open-source LLM to generate conversational responses locally, providing users with a personal AI companion.
+a simple AI-powered chatbot built using **Ollama, LangChain, and Streamlit**. It uses an open-source LLM to generate conversational responses locally, providing users with a personal AI companion.
 
 ## 🏗️ Architecture
 
@@ -36,7 +36,7 @@ The application connects Ollama with LangChain components and a Streamlit interf
 
 Download and install Ollama from [ollama.com](https://ollama.com/).
 
-### 2. Download the Llama model Terminal
+### 2. Download the Llama model in Terminal
 
 ```bash
 ollama pull llama3.2:1b
@@ -47,15 +47,12 @@ ollama pull llama3.2:1b
 pip install langchain-community langchain-core streamlit
 ```
 
-### 4. Run the application 
+### 4. Save the file and Run the application 
 
 ```
 python -m streamlit run ollama_chatbot.py
 ```
 
-### 5. Open the application
-
-Visit `http://localhost:8501` in your browser.
 
 ## **🖥️ Application Output**
 
@@ -64,8 +61,3 @@ The Streamlit interface allows users to enter questions and receive AI-generated
 <img width="959" height="554" alt="Screenshot 2026-12-01 122831" src="https://github.com/user-attachments/assets/b2af8fc7-bf17-43ab-a7cd-f53bd5c605ae" />
 
 
-## **🎯 Project Outcome**
-
-Successfully developed a local AI chatbot by integrating an open-source LLM with LangChain and Streamlit, demonstrating prompt engineering, LLM integration, and interactive application development.
-
-```
